@@ -1,0 +1,171 @@
+# Logistics Data Analysis – YuvaIntern
+
+## Internship Project
+
+This repository contains the work completed as part of the YuvaIntern Logistics Data Analyst Internship.
+
+The project focuses on applying Python and data analysis techniques to logistics and supply-chain problems. The work covers strategic planning, KPI identification, data exploration, data cleaning, preprocessing, and preparation of logistics data for further analysis.
+
+---
+
+## Week 1 – Strategic Planning and Data Exploration
+
+### Objective
+
+The objective of Week 1 was to define a logistics scenario, identify important Key Performance Indicators (KPIs), research suitable data science methods, and create a strategic roadmap for logistics data analysis.
+
+### Logistics Scenario
+
+The project considers a logistics company that wants to improve delivery performance while controlling transportation costs. The analysis focuses on delivery distance, delivery time, shipping cost, on-time delivery, and customer satisfaction.
+
+### Key Performance Indicators
+
+The main KPIs identified are:
+
+1. On-Time Delivery Rate
+2. Average Delivery Time
+3. Average Shipping Cost
+4. Average Customer Rating
+
+### Data Science Methods
+
+The following methods can be applied to logistics analytics:
+
+- Exploratory Data Analysis (EDA)
+- Regression
+- Clustering
+- Data Visualization
+- Predictive Modelling
+- Route Optimization
+
+### Week 1 Python File
+
+`logistics_analysis.py`
+
+This script demonstrates:
+
+- Logistics dataset creation
+- Data-quality checks
+- KPI calculation
+- Identification of delayed orders
+- Correlation analysis
+- Data visualization
+- Strategic recommendations
+
+---
+
+## Week 2 – Data Collection, Cleaning and Preprocessing
+
+### Objective
+
+The objective of Week 2 is to prepare logistics data for reliable analysis by identifying and addressing common data-quality problems.
+
+### Dataset
+
+The reference dataset used for this task is the **DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS** dataset.
+
+The dataset contains supply-chain and logistics information such as:
+
+- Orders
+- Shipping modes
+- Sales
+- Shipping time
+- Customers
+- Products
+- Delivery performance
+
+### Data Cleaning Steps
+
+The preprocessing workflow includes:
+
+1. Checking dataset structure
+2. Checking missing values
+3. Removing duplicate records
+4. Handling missing numerical values
+5. Standardizing categorical variables
+6. Detecting potential outliers
+7. Handling extreme values
+8. Creating new logistics features
+9. Normalizing numerical data
+10. Performing final quality checks
+
+### Feature Engineering
+
+The project creates useful logistics features such as:
+
+- `Delay_Days`
+- `Late_Flag`
+- `Sales_Normalized`
+
+These features can be useful for delivery-performance analysis and predictive modelling.
+
+### Week 2 Python File
+
+`week2_data_preprocessing.py`
+
+The script demonstrates:
+
+- Missing-value analysis
+- Duplicate removal
+- Median imputation
+- Categorical data standardization
+- IQR-based outlier detection
+- Feature engineering
+- Normalization
+- Data-quality validation
+- Exporting cleaned data
+
+---
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Data Analysis
+- Exploratory Data Analysis
+- Data Preprocessing
+- Data Visualization
+
+---
+
+## Project Roadmap
+
+The overall project follows this workflow:
+
+1. Data Collection
+2. Data Cleaning
+3. Data Preprocessing
+4. Exploratory Data Analysis
+5. KPI Analysis
+6. Data Visualization
+7. Predictive Modelling
+8. Logistics Optimization
+9. Business Recommendations
+
+---
+
+## Expected Outcomes
+
+The project aims to improve understanding of logistics operations through data-driven analysis.
+
+Potential benefits include:
+
+- Improved on-time delivery performance
+- Identification of delivery delays
+- Better route planning
+- Transportation cost control
+- Improved customer satisfaction
+- Better operational decision-making
+
+---
+
+## Repository Structure
+
+```text
+logistics-data-analysis/
+│
+├── README.md
+├── logistics_analysis.py
+└── week2_data_preprocessing.py
