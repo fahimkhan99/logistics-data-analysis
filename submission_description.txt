@@ -1,0 +1,9 @@
+This report presents my Week 3 YuvaIntern Logistics Data Analyst project focused on advanced data analysis and visualization. The project uses logistics shipment data containing delivery time, shipment volume, transportation cost, route distance and on-time delivery status. The objective is to explore operational performance and convert logistics records into useful business insights.
+
+The analysis uses Python, Pandas and Matplotlib. Exploratory Data Analysis is performed to understand delivery performance and cost behavior. A Cost_per_Unit metric is calculated to compare transportation efficiency across shipments. Delivery time is analyzed to identify normal operating ranges and potentially delayed shipments. Shipment volume is compared with transportation cost to understand how shipment size affects logistics expenditure. On-time and delayed shipments are also compared as an important service-performance KPI.
+
+Three visualizations are included in the report. The first visualization presents the distribution of delivery time. The second shows the relationship between shipment volume and transport cost. The third compares on-time and delayed shipments. These visualizations make logistics trends easier to understand and communicate.
+
+The project highlights the importance of monitoring delivery reliability, transportation cost and cost efficiency together. Delayed shipments can be investigated using distance and other operational factors, while unusually expensive shipments can be reviewed for route or carrier inefficiencies.
+
+The GitHub project contains the Python analysis file, logistics dataset, README documentation and visualization outputs. This project demonstrates the practical use of data analysis and visualization techniques for logistics decision-making.
