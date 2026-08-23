@@ -1,21 +1,17 @@
-# Logistics Data Analysis – YuvaIntern Week 3
+# YuvaIntern Week 4 — Predictive Modeling and Optimization in Logistics
 
-This project demonstrates advanced data analysis and visualization for a logistics scenario.
+This project builds a Random Forest regression model to predict logistics delivery time.
 
-## Objectives
-- Explore delivery performance
-- Analyze shipment volume and transportation cost
-- Calculate cost efficiency
-- Visualize logistics trends
-- Generate actionable insights
-
-## Tools
-Python, Pandas, Matplotlib
+## Results
+- MAE: 1.087 days
+- RMSE: 1.453 days
+- R²: 0.577
 
 ## Files
-- `logistics_analysis.py` – analysis and visualization code
-- `logistics_data.csv` – logistics dataset
-- `visualizations/` – report visualization images
+- `logistics_week4_dataset.csv` — simulated logistics dataset
+- `week4_predictive_model.py` — model training and evaluation
+- `charts/` — project visualizations
+- `Week4_Logistics_Predictive_Modeling_Report.docx` — final report
 
-## Week 3
-The project examines delivery-time distribution, shipment volume versus transportation cost, and on-time delivery performance.
+## Tools
+Python, Pandas, NumPy, Scikit-learn, Matplotlib.
